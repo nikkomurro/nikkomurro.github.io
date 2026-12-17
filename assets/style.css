@@ -78,6 +78,7 @@ summary:hover::after { border-color: var(--link); color: var(--link); }
 .job { display: flex; column-gap: 16px; align-items: baseline; flex-wrap: wrap; padding-right: 14px; }
 .job strong { font-size: 21px; letter-spacing: -.036em; font-weight: 580; }
 .job > span { color: var(--muted-foreground); font-size: 15px; }
+.job > .where { flex-basis: 100%; margin-top: 3px; font: 450 12.5px/1.5 var(--font-mono); letter-spacing: -.04em; }
 .description { margin-left: var(--column); max-width: min(640px, 72%); padding: 0 0 27px; margin-top: -10px; line-height: 1.65; color: var(--muted-foreground); text-wrap: pretty; }
 .description p + p { margin-top: 8px; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
@@ -146,6 +147,7 @@ footer { padding: 23px 0; font-size: 14px; font-weight: 500; }
   .date,time { font-size: 12px; }
   .job strong { font-size: 19px; }
   .job > span, .description, .skills, .closing { font-size: 14px; }
+  .job > .where { font-size: 12px; }
   summary { padding-block: 18px; }
   .awards li { grid-template-columns: 84px 1fr; }
 }
@@ -210,6 +212,7 @@ footer { padding: 23px 0; font-size: 14px; font-weight: 500; }
   summary { grid-template-columns: var(--column) 1fr; gap: 0; padding-block: 8pt; }
   .job { display: flex; flex-wrap: wrap; grid-column: 2; column-gap: 10pt; }
   .job strong { font-size: 11pt; }
+  .job > .where { margin-top: 1pt; font-size: 8.5pt; }
   .description { margin: 0 0 0 var(--column); padding-bottom: 8pt; }
   details::details-content { display: block; content-visibility: visible; }
   details,.skills,.closing section { break-inside: avoid; }
